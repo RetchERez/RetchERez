@@ -1,8 +1,14 @@
 # RetchERezzed
 
-**Modder and ROM hacker**
+**Modder, ROM hacker and cyberpunk fan**
 
-I'm Retch, also known as RetchERezzed on [Nexus Mods](https://www.nexusmods.com/profile/RetchERezzed). This is my official GitHub account. I hack old console games, mod newer PC games and translate games that never left Japan.
+Hey, I'm Retch! You might know me as RetchERezzed on [Nexus Mods](https://www.nexusmods.com/profile/RetchERezzed). Welcome to my official GitHub.
+
+I'm a huge fan of cyberpunk, and I mean the whole genre: neon streets, shady megacorps, deckers, and hacking your way into places you really shouldn't be. That's why you'll find so much [Shadowrun](https://github.com/RetchERez/Shadowrun-MegaCD-SegaCD-English), [Cyberpunk 2077](https://github.com/RetchERez/Cyberpunk-Hack-The-Corps) and [Nivalis Nights](https://github.com/RetchERez/Nivalis-Dreamspace) here.
+
+My other love is old games, especially the strange and overlooked ones that had a great idea and never quite got there. I like to open them up, fix what always bugged me, and give people a good reason to play them again. When a game never left Japan, I try to bring it over in English.
+
+Everything here is free. Grab whatever looks fun, and if you find a bug or just want to tell me how your run went, open an issue and say hi.
 
 ## Achievements
 
@@ -35,6 +41,18 @@ I'm Retch, also known as RetchERezzed on [Nexus Mods](https://www.nexusmods.com/
 
 More: Classic Rounds for [Final Fantasy IV](https://github.com/RetchERez/FFIV-Advance-Classic-Rounds), [V](https://github.com/RetchERez/FFV-Advance-Classic-Rounds) and [VI](https://github.com/RetchERez/FFVI-Advance-Classic-Rounds) Advance, [Suikoden II: Rebalanced](https://github.com/RetchERez/Suikoden-II-Rebalanced), [Robotrek: New Bot Types](https://github.com/RetchERez/Robotrek-New-Bot-Types)
 
+## Cyberpunk corner
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://github.com/RetchERez/Cyberpunk-Hacking-Replacement"><img src="images/hack-the-corps.jpg" alt="Hacking Replacement" width="260"></a><br><b><a href="https://github.com/RetchERez/Cyberpunk-Hacking-Replacement">Hacking Replacement</a></b><br><sub>A new hacking minigame in place of Breach Protocol (Cyberpunk 2077)</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/RetchERez/Nivalis-Dreamspace"><img src="images/dreamspace.jpg" alt="Dreamspace" width="260"></a><br><b><a href="https://github.com/RetchERez/Nivalis-Dreamspace">Dreamspace</a></b><br><sub>A flying city inside your VR headset (Nivalis Nights)</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://github.com/RetchERez/Nivalis-Arcade"><img src="images/nivalis-arcade.jpg" alt="Nivalis Arcade" width="260"></a><br><b><a href="https://github.com/RetchERez/Nivalis-Arcade">Nivalis Arcade</a></b><br><sub>Six playable arcade cabinets (Nivalis Nights)</sub></td>
+</tr>
+</table>
+
+More: [Hack The Corps](https://github.com/RetchERez/Cyberpunk-Hack-The-Corps) and [Description Revival](https://github.com/RetchERez/Cyberpunk-Description-Revival) (Cyberpunk 2077), [Databroker](https://github.com/RetchERez/Nivalis-Databroker) (Nivalis Nights), [Shadowrun in English](https://github.com/RetchERez/Shadowrun-MegaCD-SegaCD-English) (Sega CD), [Shadowrun: Expanded Dialogue](https://github.com/RetchERez/ShadowrunSNES-Expanded-Dialogue) (SNES), [Shadowrun QoL Fixes](https://github.com/RetchERez/Shadowrun_Gen_QoL_Fixes) (Genesis)
+
 ## PC mods
 
 <table>
@@ -44,7 +62,7 @@ More: Classic Rounds for [Final Fantasy IV](https://github.com/RetchERez/FFIV-Ad
 </tr>
 </table>
 
-More: [DS3 Offline Multiplayer](https://github.com/RetchERez/DS3-Offline-Multiplayer) (Dark Souls III), [Thine Enemy](https://github.com/RetchERez/Skyrim-Thine-Enemy) (Skyrim), [PraxisUI](https://github.com/RetchERez/Starfield-PraxisUI) (Starfield), [Hack The Corps](https://github.com/RetchERez/Cyberpunk-Hack-The-Corps) (Cyberpunk 2077), [Nivalis Arcade](https://github.com/RetchERez/Nivalis-Arcade) (Nivalis Nights)
+More: [DS3 Offline Multiplayer](https://github.com/RetchERez/DS3-Offline-Multiplayer) (Dark Souls III), [Thine Enemy](https://github.com/RetchERez/Skyrim-Thine-Enemy) (Skyrim), [PraxisUI](https://github.com/RetchERez/Starfield-PraxisUI) (Starfield)
 
 ## English translations
 
