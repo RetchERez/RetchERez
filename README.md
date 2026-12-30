@@ -57,7 +57,7 @@ More: [Hack The Corps](https://github.com/RetchERez/Cyberpunk-Hack-The-Corps) an
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top"><a href="https://github.com/RetchERez/skyrim-vats"><img src="images/skyvats.jpg" alt="SkyVATS" width="400"></a><br><b><a href="https://github.com/RetchERez/skyrim-vats">SkyVATS</a></b><br><sub>Aim at limbs in slow motion (Skyrim)</sub></td>
+<td width="50%" align="center" valign="top"><a href="https://github.com/RetchERez/SkyVATS"><img src="images/skyvats.jpg" alt="SkyVATS" width="400"></a><br><b><a href="https://github.com/RetchERez/SkyVATS">SkyVATS</a></b><br><sub>Aim at limbs in slow motion (Skyrim)</sub></td>
 <td width="50%" align="center" valign="top"><a href="https://github.com/RetchERez/XCom_AlienConquest"><img src="images/alien-conquest.png" alt="X-COM: Alien Conquest" width="400"></a><br><b><a href="https://github.com/RetchERez/XCom_AlienConquest">X-COM: Alien Conquest</a></b><br><sub>Play the alien side (OpenXcom Extended)</sub></td>
 </tr>
 </table>
