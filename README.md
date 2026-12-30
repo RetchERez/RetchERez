@@ -10,6 +10,19 @@ My other love is old games, especially the strange and overlooked ones that had 
 
 Everything here is free. Grab whatever looks fun, and if you find a bug or just want to tell me how your run went, open an issue and say hi.
 
+## Latest news
+
+**December 30, 2026: my mods and ROM hacks have a home here now**
+
+Hey everyone! I spent the last days moving my mods, ROM hacks, translations and tools to GitHub and cleaning up the pages. More than 100 projects are here now, with new descriptions, more pictures and easy downloads.
+
+- **New app:** [TaskAlert](https://github.com/RetchERez/TaskAlert), pixel pets by your clock that show which Claude and ChatGPT tasks need you
+- **New ROM hacks here:** [Ultima: Vice & Virtue](https://github.com/RetchERez/Ultima-Vice-and-Virtue) and [Ultima III: Exodus Visual Fixes](https://github.com/RetchERez/Ultima-III-Exodus-NES-Scroll-and-Flicker-Fix), both for the NES
+- **Skyrim:** [SkyVATS](https://github.com/RetchERez/SkyVATS) 1.1 and [Main Menu Volume Boost](https://github.com/RetchERez/Main-Menu-Volume-Boost) 1.1, both with full source code
+- **For the curious:** the [SimRaiser source code](https://github.com/RetchERez/SimRaiser-Source) and the very first [Kid Icarus Shmup demo](https://github.com/RetchERez/Kid-Icarus-Shmup-Demo)
+
+Thank you to everyone who plays these, reports bugs and leaves kind words. It means a lot. Have a great new year!
+
 ## Achievements
 
 - **100+** public projects
@@ -18,6 +31,13 @@ Everything here is free. Grab whatever looks fun, and if you find a bug or just 
 - **9** games with English translations
 - **4,600+** downloads for [SimRaiser](https://github.com/RetchERez/SimRaiser-Patch), my most downloaded ROM hack
 - Built [ROMancer](https://github.com/RetchERez/ROMancer), my own ROM editor for six classic systems
+- Made [TaskAlert](https://github.com/RetchERez/TaskAlert), my own desktop app with pixel pets
+
+## Made by me: TaskAlert
+
+<p align="center"><a href="https://github.com/RetchERez/TaskAlert"><img src="https://raw.githubusercontent.com/RetchERez/TaskAlert/main/docs/media/pets.gif" alt="The five TaskAlert pets" width="800"></a></p>
+
+**[TaskAlert](https://github.com/RetchERez/TaskAlert)** is my own Windows app. Little pixel pets sit by your clock and show which Claude and ChatGPT tasks are working, finished or waiting for you, so you never have to keep checking. It is free, and unofficial.
 
 ## ROM hacks
 
